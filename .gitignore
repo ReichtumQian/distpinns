@@ -1,0 +1,16 @@
+__pycache__/
+lightning_logs/
+results/
+logs/
+examples/*/data/
+*cache
+*.ckpt
+*.mat
+*.pt
+*.csv
+*.png
+runtime.txt
+*egg-info
+*.pdf
+*.npz
+pl_profile

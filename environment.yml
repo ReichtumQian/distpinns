@@ -1,0 +1,28 @@
+name: pinns
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+
+  # --- PyTorch & CUDA ---
+  - pytorch::pytorch
+  - pytorch::pytorch-cuda # depend on your GPU version
+  - pytorch::torchvision
+  - pytorch::torchaudio
+
+  # --- PyTorch Lightning ---
+  - conda-forge::pytorch-lightning
+  - conda-forge::pytest
+  - conda-forge::tqdm
+  - conda-forge::scipy
+  - conda-forge::pandas
+  
+  # --- pip ---
+  - pip
+  - pip:
+    - matplotlib
+    - scikit-image
+    - pypdf2
