@@ -25,4 +25,6 @@ python -m pip install -e .
 
 ## License
 
-distpinns is released under the [MIT License](LICENSE).
+Code is released under the [MIT License](LICENSE).
+
+[`distpinns/models/gradient_fn.py`](distpinns/models/gradient_fn.py) is adapted from [PINNs-Torch](https://github.com/rezaakb/pinns-torch/blob/3326ea2a12e8c382b9f25e040f5c9cede3127034/pinnstorch/utils/gradient_fn.py) and is distributed under the [BSD 3-Clause License](LICENSE.pinns-torch).

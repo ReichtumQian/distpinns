@@ -1,3 +1,9 @@
+# SPDX-License-Identifier: BSD-3-Clause
+# Copyright (c) 2023, Reza Akbarian Bafghi
+#
+# Adapted from PINNs-Torch (see LICENSE.pinns-torch for the full terms).
+# https://github.com/rezaakb/pinns-torch/blob/3326ea2a12e8c382b9f25e040f5c9cede3127034/pinnstorch/utils/gradient_fn.py
+
 from typing import Dict, List, Union, Optional, Tuple
 
 import torch 
